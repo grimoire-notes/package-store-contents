@@ -66,6 +66,27 @@
       ],
       "tags": ["japanese", "hiragana", "language", "reference", "chart"],
       "added": "2026-11-22"
+    },
+    {
+      "id": "io.github.badruk.tables",
+      "name": "Tables",
+      "version": "0.1.0",
+      "type": "widget",
+      "author": "Davide Barbieri",
+      "category": "Education",
+      "summary": "CODATA physical constants by topic, with search, in English and Italian.",
+      "description": "Tables is a resizable reference widget with the CODATA 2022 recommended values of the physical constants, from NIST. Browse them by topic or search by name or symbol, then open a constant to see its full value, uncertainty, unit and topic. Settings choose the language (English or Italiano), how powers of ten are written (× 10ⁿ or e) and how many significant figures the list shows; a rounded value is marked with ≈. The widget shows only the bundled CODATA constants: it has no way to add values of your own. Values are for reference only, with no warranty of correctness.",
+      "license": "MIT",
+      "repository": "https://github.com/badruk/grimoire-tables",
+      "manifest": "packages/io.github.badruk.tables/package.yaml",
+      "icon": "library",
+      "screenshots": [
+        "packages/io.github.badruk.tables/screens/01-list.png",
+        "packages/io.github.badruk.tables/screens/02-search.png",
+        "packages/io.github.badruk.tables/screens/03-detail.png"
+      ],
+      "tags": ["physics", "constants", "codata", "science", "reference"],
+      "added": "2026-12-03"
     }
   ]
 }
