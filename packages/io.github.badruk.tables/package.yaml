@@ -1,0 +1,40 @@
+name: Tables
+id: io.github.badruk.tables
+type: widget
+version: 0.1.0
+author: Davide Barbieri
+description: CODATA physical constants by topic, with search, in English and Italian.
+license: MIT
+repository: https://github.com/badruk/grimoire-tables
+min_grimoire_version: 2.3.0
+platforms: [all]
+artifact:
+  path: tables.bin
+  sha256: b1f54abad42b306929f4029ddb9fb5f36af7ae1fd9b3650d9bba9abdc5667b16
+  size: 79246
+capabilities: [editor:overlay, storage:widget-local]
+settings:
+  - key: language
+    label: Language
+    type: choice
+    default: English
+    choices: [English, Italiano]
+  - key: notation
+    label: Powers of ten
+    type: choice
+    default: × 10ⁿ
+    choices: [× 10ⁿ, e]
+  - key: sig_figs
+    label: Significant figures
+    type: choice
+    default: "4"
+    choices: [All, "3", "4", "5", "6"]
+spec:
+  runtime: wasm
+  icon: library
+  minimizable: true
+  size:
+    mode: resizable
+    default: [1000, 1300]
+    min: [760, 900]
+    max: [1302, 1736]
