@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Signatures are raw bytes: never normalize them
+*.sig binary
