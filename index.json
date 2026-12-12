@@ -24,8 +24,19 @@
       "screenshots": [
         "packages/com.nebuff.wordle/screens/01-board.png"
       ],
-      "tags": ["wordle", "word game", "daily", "puzzle", "games"],
-      "added": "2026-11-22"
+      "tags": [
+        "wordle",
+        "word game",
+        "daily",
+        "puzzle",
+        "games"
+      ],
+      "added": "2026-11-22",
+      "sha256": "439d4109edf1ce263d77637613954d9bde91d40bf27c7f8a7f32e6ca0ce26c60",
+      "capabilities": [
+        "network:http",
+        "storage:app-local"
+      ]
     },
     {
       "id": "com.grimoire.calculator",
@@ -45,8 +56,19 @@
         "packages/com.grimoire.calculator/screens/02-scientific.png",
         "packages/com.grimoire.calculator/screens/03-converter.png"
       ],
-      "tags": ["calculator", "scientific", "programming", "unit converter", "productivity"],
-      "added": "2026-11-22"
+      "tags": [
+        "calculator",
+        "scientific",
+        "programming",
+        "unit converter",
+        "productivity"
+      ],
+      "added": "2026-11-22",
+      "sha256": "cbdded0a54dfea3029f85dfe92ecb016dfd4ebe5be9f08ab55c15309269f42cb",
+      "capabilities": [
+        "editor:overlay",
+        "storage:widget-local"
+      ]
     },
     {
       "id": "com.nebuff.hiragana",
@@ -64,8 +86,18 @@
       "screenshots": [
         "packages/com.nebuff.hiragana/screens/01-chart.png"
       ],
-      "tags": ["japanese", "hiragana", "language", "reference", "chart"],
-      "added": "2026-11-22"
+      "tags": [
+        "japanese",
+        "hiragana",
+        "language",
+        "reference",
+        "chart"
+      ],
+      "added": "2026-11-22",
+      "sha256": "fdf1d8a0df54a09804aa6affe2ec144665647fa445c45e406bbee6ae6d9f2db9",
+      "capabilities": [
+        "editor:overlay"
+      ]
     }
   ]
 }
