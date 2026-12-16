@@ -102,7 +102,7 @@
     {
       "id": "muertris",
       "name": "Muertris",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "type": "app",
       "author": "ganten1998",
       "category": "Games",
@@ -126,7 +126,7 @@
         "e-ink"
       ],
       "added": "2026-12-16",
-      "sha256": "64855c8bf7bd12ae04a265a606589a1ba13eb68fe183b89bd71b93cf694b4e9b",
+      "sha256": "a811e94fc532ff0b76ef839e3ed9b0c93250c520a946676bb4f7176aaf5d721d",
       "capabilities": [
         "storage:app-local"
       ]
