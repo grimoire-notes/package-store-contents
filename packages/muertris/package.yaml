@@ -1,6 +1,6 @@
 name: Muertris
 id: muertris
-version: 0.3.8
+version: 0.3.15
 type: app
 author: ganten1998
 description: A falling-block puzzle game for e-ink, with a Día de Muertos look.
@@ -10,8 +10,8 @@ platforms: [all]
 repository: https://github.com/ganten1998/muertris
 artifact:
   path: app.wasm
-  sha256: 1b653fa9a5bf88b9345c14651dd60c78a2763f2e6ef37c66b79af92b3cba4e67
-  size: 301382
+  sha256: afca3e951edd997aa6373f3761843fc54df516d9e36a9d5dafef5603cfa7ea5b
+  size: 396333
 capabilities: [storage:app-local]
 spec:
   runtime: wasm
@@ -21,3 +21,4 @@ spec:
   icon_size: 21238
   status_bar: false
   back_key: app
+  quick_refresh: true
