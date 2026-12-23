@@ -2,7 +2,7 @@
   "version": 1,
   "name": "Grimoire Package Store",
   "tagline": "Apps and widgets made for Grimoire.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "featured": [
     "com.nebuff.wordle",
     "com.grimoire.calculator"
@@ -102,12 +102,12 @@
     {
       "id": "muertris",
       "name": "Muertris",
-      "version": "0.3.8",
+      "version": "0.3.15",
       "type": "app",
       "author": "ganten1998",
       "category": "Games",
       "summary": "A falling-block puzzle game for e-ink, with a Día de Muertos look.",
-      "description": "Muertris is a falling-block puzzle game made for e-ink, drawn in pure black and white with a Día de Muertos look. It has eight modes: Vigilia (level climb), Carrera (line race), Vela (score attack), Ofrenda (calm), Cripta (dig race), Catrina (expert trial), Tierra (survival) and Taller (practice). Rotate both ways, hold a piece, soft and hard drop, with handling you can tune to the millisecond and controls for a keyboard or a controller. Skins, wallpapers and ornate borders, records and replays are kept on the device. The game redraws only what changes, so play stays smooth on an e-ink screen. On Grimoire before 2.5, Esc leaves the game instead of pausing it.",
+      "description": "Muertris is a falling-block puzzle game made for e-ink, drawn in pure black and white with a Día de Muertos look. It has nine modes: Vigilia (level climb), Carrera (line race), Vela (score attack), Ofrenda (calm), Cripta (dig race), Catrina (expert trial), Tierra (survival), Taller (practice) and Escuela, a coach that teaches the fewest keys for every spot. Rotate both ways, hold a piece, soft and hard drop, with handling you can tune to the millisecond and controls for a keyboard or a controller. Finesse is counted in every mode if you like, and a second control style, Arcade, has turns and drop keys of its own. Skins, wallpapers and ornate borders, records and replays are kept on the device. The game redraws only what changes, so play stays smooth on an e-ink screen. On Grimoire before 2.5, Esc leaves the game instead of pausing it.",
       "license": "GPL-3.0-or-later",
       "repository": "https://github.com/ganten1998/muertris",
       "manifest": "packages/muertris/package.yaml",
@@ -116,7 +116,8 @@
         "packages/muertris/screens/01-cripta.png",
         "packages/muertris/screens/02-carrera-dark.png",
         "packages/muertris/screens/03-modes.png",
-        "packages/muertris/screens/04-results.png"
+        "packages/muertris/screens/04-results.png",
+        "packages/muertris/screens/05-escuela.png"
       ],
       "tags": [
         "falling blocks",
@@ -126,7 +127,7 @@
         "e-ink"
       ],
       "added": "2026-12-16",
-      "sha256": "1b653fa9a5bf88b9345c14651dd60c78a2763f2e6ef37c66b79af92b3cba4e67",
+      "sha256": "afca3e951edd997aa6373f3761843fc54df516d9e36a9d5dafef5603cfa7ea5b",
       "capabilities": [
         "storage:app-local"
       ]
