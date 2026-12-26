@@ -1,0 +1,31 @@
+name: Flashcards
+id: flashcards
+version: 0.1.0
+type: app
+author: ganten1998
+description: Flashcards that come back just before you would forget them. Write your own with the pen.
+license: GPL-3.0-or-later
+min_grimoire_version: 2.4.1
+platforms: [all]
+repository: https://github.com/ganten1998/flashcards
+artifact:
+  path: app.wasm
+  sha256: 1baa348b0d3153d493a550cf2fe41fda84e88556db30dfeadfbf372c0070ef4d
+  size: 277684
+capabilities: [storage:app-local, ink:pages]
+spec:
+  runtime: wasm
+  entry: _start
+  icon: icon.ico
+  icon_sha256: f1a09fcfa0a00bfe48ce9a850d5f72832be9a37dc257b0ccf4cbd3afbd2d97e9
+  icon_size: 21238
+  status_bar: true
+  back_key: app
+  ink_page:
+    name: Make Flashcard
+    name_es: Crear tarjeta
+    frames:
+      - name: Front
+        name_es: Anverso
+      - name: Back
+        name_es: Reverso
