@@ -135,12 +135,12 @@
     {
       "id": "flashcards",
       "name": "Flashcards",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "type": "app",
       "author": "ganten1998",
       "category": "Education",
-      "summary": "Write your own flashcards with the pen. Each comes back just before you would forget it.",
-      "description": "Flashcards you write yourself, with the pen: a question on the front, its answer on the back. The app comes without cards, and it needs a Grimoire newer than 2.4.0. It shows you a front; you write or say the answer, turn the card over and say how it went: Again, Hard, Good or Easy. From that it works out the day on which the card is worth asking again, just before you would forget it, with FSRS-7 by Open Spaced Repetition. Write a card in the app, or from the notebook you are in. Cards can be changed, paused and deleted, the last answers can be taken back, and you choose how many new cards come a day. A keyboard or a controller reaches everything too. Nothing leaves the tablet.",
+      "summary": "Write flashcards with the pen. Each comes back before you forget it.",
+      "description": "Flashcards you write yourself, with the pen: a question on the front, its answer on the back. The app comes without cards, and it needs version 2.4.1 or newer of the notebook app. It shows you a front; you write or say the answer, turn the card over and say how it went: Again, Hard, Good or Easy. From that it works out the day on which the card is worth asking again, just before you would forget it, with FSRS-7 by Open Spaced Repetition. Write a card in the app, or from the notebook you are in. Cards can be changed, paused and deleted, the last answers can be taken back, and you choose how many new cards come a day. A keyboard or a controller reaches everything too. Nothing leaves your device.",
       "license": "GPL-3.0-or-later",
       "repository": "https://github.com/ganten1998/flashcards",
       "manifest": "packages/flashcards/package.yaml",
@@ -153,14 +153,12 @@
         "packages/flashcards/screens/05-card.png"
       ],
       "tags": [
-        "flashcards",
         "spaced repetition",
-        "learning",
         "study",
         "handwriting"
       ],
       "added": "2026-12-26",
-      "sha256": "1baa348b0d3153d493a550cf2fe41fda84e88556db30dfeadfbf372c0070ef4d",
+      "sha256": "24eba4dfd850c03ad116024442d70a64e8557194a5553a28bb724912f97e33a7",
       "capabilities": [
         "ink:pages",
         "storage:app-local"

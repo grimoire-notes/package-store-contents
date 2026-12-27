@@ -1,6 +1,6 @@
 name: Flashcards
 id: flashcards
-version: 0.1.0
+version: 0.1.1
 type: app
 author: ganten1998
 description: Flashcards that come back just before you would forget them. Write your own with the pen.
@@ -10,8 +10,8 @@ platforms: [all]
 repository: https://github.com/ganten1998/flashcards
 artifact:
   path: app.wasm
-  sha256: 1baa348b0d3153d493a550cf2fe41fda84e88556db30dfeadfbf372c0070ef4d
-  size: 277684
+  sha256: 24eba4dfd850c03ad116024442d70a64e8557194a5553a28bb724912f97e33a7
+  size: 278075
 capabilities: [storage:app-local, ink:pages]
 spec:
   runtime: wasm
