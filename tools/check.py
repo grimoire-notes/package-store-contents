@@ -90,6 +90,11 @@ def check_package(entry, seen):
             got = hashlib.sha256(data).hexdigest()
             if got.lower() != artifact_sha.lower():
                 errors.append(f"{pid}: artifact sha256 {got} != {artifact_sha}")
+        # The catalog's pins, which Grimoire holds an install to (Grimoire's tools/store-pins.py writes them).
+        if entry.get("sha256") != artifact_sha.lower():
+            errors.append(f"{pid}: the catalog's sha256 pin is not the manifest's")
+    if not isinstance(entry.get("capabilities"), list):
+        errors.append(f"{pid}: the catalog pins no capabilities")
     # An app's own icon is another published file with its own digest in the manifest.
     icon_name = scalar(text, "icon")
     icon_sha = scalar(text, "icon_sha256")
@@ -138,8 +143,11 @@ def main():
         for shot in entry.get("screenshots", []):
             if not isinstance(shot, str):
                 errors.append(f"{entry.get('id')}: screenshot paths must be strings")
-    if index.get("featured") and index["featured"] not in seen:
-        errors.append(f"featured package {index['featured']!r} is not in packages")
+    # One id, or a list of them.
+    featured = index.get("featured") or []
+    for pid in [featured] if isinstance(featured, str) else featured:
+        if pid not in seen:
+            errors.append(f"featured package {pid!r} is not in packages")
     if errors:
         for e in errors:
             print(f"error: {e}", file=sys.stderr)

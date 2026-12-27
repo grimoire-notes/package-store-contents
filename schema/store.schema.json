@@ -10,7 +10,12 @@
     "name": { "type": "string", "minLength": 1, "maxLength": 120 },
     "tagline": { "type": "string", "maxLength": 240 },
     "updated": { "type": "string", "maxLength": 32 },
-    "featured": { "type": "string", "maxLength": 128 },
+    "featured": {
+      "oneOf": [
+        { "type": "string", "maxLength": 128 },
+        { "type": "array", "maxItems": 12, "items": { "type": "string", "maxLength": 128 } }
+      ]
+    },
     "packages": {
       "type": "array",
       "maxItems": 200,
@@ -26,7 +31,7 @@
     },
     "package": {
       "type": "object",
-      "required": ["id", "name", "version", "type", "author", "summary", "description", "license", "repository", "manifest", "icon", "screenshots"],
+      "required": ["id", "name", "version", "type", "author", "summary", "description", "license", "repository", "manifest", "sha256", "capabilities", "icon", "screenshots"],
       "additionalProperties": false,
       "properties": {
         "id": {
@@ -46,6 +51,13 @@
         "repository": { "type": "string", "format": "uri", "maxLength": 512 },
         "homepage": { "type": "string", "format": "uri", "maxLength": 512 },
         "manifest": { "$ref": "#/$defs/relativeOrHttps" },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "capabilities": {
+          "type": "array",
+          "maxItems": 32,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1, "maxLength": 64 }
+        },
         "icon": { "$ref": "#/$defs/relativeOrHttps" },
         "screenshots": {
           "type": "array",
